@@ -1,0 +1,14 @@
+# Virtual environments
+venv/
+.venv/
+
+# API keys and environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+hdb.db
+
+.DS_Store
